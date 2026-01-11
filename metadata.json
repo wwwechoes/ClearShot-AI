@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ClearShot AI",
+  "description": "Instantly understand any screenshot. Upload or paste a screen capture to get a plain-English explanation, context analysis, and actionable next steps.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
